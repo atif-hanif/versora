@@ -63,6 +63,19 @@
 	.cg-ed-actions {
 		margin-left: 0;
 	}
+
+	.blog-cta-row::before,
+    .blog-cta-row::after { 
+		display: none; 
+	}
+
+    .blog-cta-row { 
+		justify-content: center; 
+	}
+
+	.mosaic-grid { 
+		grid-template-columns: 1fr; 
+	}
 }
 
 @media (max-width: 640px) {
